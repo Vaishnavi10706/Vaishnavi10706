@@ -79,10 +79,10 @@
 
 **React • Flask • MySQL • Gemini API**
 
-An AI powered platform designed to help users analyze and improve their resumes.
+An AI powered platform designed to help **users analyze** and **improve their resumes**.
 
-* Integrated LLM powered resume analysis and feedback.
-* Built a full stack architecture with authentication and database management.
+* Integrated **LLM powered resume analysis** and feedback.
+* Built a Full stack architecture with authentication and database management.
 * Designed the application to provide actionable suggestions for improving resumes.
 * Combined AI capabilities with a user friendly web interface.
 
@@ -110,7 +110,7 @@ An end to end analytics project focused on understanding and predicting customer
 * Designed a relational database structure for customer analytics.
 * Performed data cleaning and exploratory analysis using Python.
 * Built machine learning workflows for churn prediction.
-* Created Power BI dashboards for customer segmentation and retention insights.
+* Created **Power BI dashboards** for customer segmentation and retention insights.
 
 ---
 
@@ -133,10 +133,10 @@ A lightweight file system comparison tool for identifying changes between snapsh
 
 A modern QR code generator built with React.
 
-* Generates QR codes from user provided URLs or text.
+* **Generates QR codes** from user provided URLs or text.
 * Validates URLs using JavaScript.
 * Supports copying generated QR codes.
-* Allows users to download QR codes as images.
+* Allows users to **download QR codes** as images.
 * Includes persistent light or dark theme support.
 
 ---
