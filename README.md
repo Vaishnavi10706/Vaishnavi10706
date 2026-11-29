@@ -2,7 +2,7 @@
 
 🎓 **Integrated B.Tech in Computer Science (AI & ML)** student at **Polaris School of Technology**
 
-💻 Software Developer focused on building **full-stack applications, AI-powered tools, scalable APIs, and data-driven solutions**.
+💻 Software Developer focused on building **full stack applications, AI powered tools, scalable APIs, and data driven solutions**.
 
 🚀 I enjoy working across the stack from designing responsive frontend interfaces to building backend APIs, databases, and machine learning systems.
 
