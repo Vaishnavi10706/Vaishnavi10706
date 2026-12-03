@@ -82,7 +82,7 @@
 An AI powered platform designed to help **users analyze** and **improve their resumes**.
 
 * Integrated **LLM powered resume analysis** and feedback.
-* Built a Full stack architecture with authentication and database management.
+* Built a **Full stack architecture with authentication and database management**.
 * Designed the application to provide actionable suggestions for improving resumes.
 * Combined AI capabilities with a user friendly web interface.
 
@@ -108,7 +108,7 @@ A data driven platform for analyzing and predicting product return behavior.
 An end to end analytics project focused on understanding and predicting customer churn.
 
 * Designed a relational database structure for customer analytics.
-* Performed data cleaning and exploratory analysis using Python.
+* Performed **data cleaning and exploratory analysis** using Python.
 * Built machine learning workflows for churn prediction.
 * Created **Power BI dashboards** for customer segmentation and retention insights.
 
@@ -135,7 +135,7 @@ A modern QR code generator built with React.
 
 * **Generates QR codes** from user provided URLs or text.
 * Validates URLs using JavaScript.
-* Supports copying generated QR codes.
+* Supports **copying generated QR codes**.
 * Allows users to **download QR codes** as images.
 * Includes persistent light or dark theme support.
 
